@@ -185,3 +185,10 @@ $$
 
 Forms a solid base for efficient curve storage, retrieval, and CAD integration.
 
+
+
+## AMG history and rollback research (2026-12-11)
+
+Preserve CM/CMA and the curve encoding vocabulary. For prescribed transport P, retention a>0 and writing record B, M_out=a P M_in+B, compose compatible segments as (a2 a1,P2 P1,a2 P2 B1+B2) and invert with M_in=P^{-1}(M_out−B)/a. Exact-record rollback amplifies terminal error by 1/a. H_AMG refers to the retained history; R_AMG to restoration of a saved extended state; A_AMG to a proposed budgeted admission/abstention policy. The affine identities are established mathematics, not a new codec or compression guarantee.
+
+[Canonical AMG symbol extension](https://github.com/RDM3DC/canonical-core/blob/a48d648a5f6387ae9512f027520c84869c34535f/docs/amg-symbol-registry-v1.md) · [AMG01–06 research record and corrected negative results](https://github.com/RDM3DC/Groks-Matrix-PI_a/blob/29c20648f56035a9bb7132895998fc9c1534b029/README.md). AMG05: 10/10 restricted smooth-near-repeat checks; AMG06 corrected: 6/9, zero successful recoveries in 192 probes, all three efficiency/generalization targets failed. These are synthetic scalar solver results, not new geometry or physics.
