@@ -1,0 +1,72 @@
+[
+  {
+    "lab": "cm_compute_lab",
+    "id": "CM-C01",
+    "bytes": 6885,
+    "sha256": "33bfecc2b74b37a82923dc7993768b8bea746a344ee6145dc7b548fc9858f232",
+    "git_blob": "29c150585b7d24814a946cc718b96e90bae6f9f0"
+  },
+  {
+    "lab": "cm_curved_lab",
+    "id": "CM-C02",
+    "bytes": 12515,
+    "sha256": "1446eaddd1744ac094848a4ffd4ce4b1a6153859b0e0f55edccc07359413b29d",
+    "git_blob": "93945e3b38e04a081916bb0c1385788e78854af4"
+  },
+  {
+    "lab": "cm_glyph_lab",
+    "id": "CM-C03",
+    "bytes": 14892,
+    "sha256": "0f936dd97f03a5f84840cef22628a07d10b865eb559384e28a7778d7a042bcde",
+    "git_blob": "d949d79d59c826be13fd180d134111fd45c5f2a1"
+  },
+  {
+    "lab": "cm_boolean_lab",
+    "id": "CM-C04",
+    "bytes": 49198,
+    "sha256": "9bf9e8811fe05587847a2c3db3d4214464ea36f8b3b57fe83211cb3e0db22892",
+    "git_blob": "57647b73f160abd9f27a84a333b2217979025b64"
+  },
+  {
+    "lab": "cm_recursive_lab",
+    "id": "CM-C05",
+    "bytes": 457375,
+    "sha256": "3fd1b750ff649972a8287610f0afc6ff266b33ae71837b90bd45018c60686822",
+    "git_blob": "9937420c09885d40bfb0a9c07aa32f09fb4c738b"
+  },
+  {
+    "lab": "cm_moving_cutter_lab",
+    "id": "CM-C06",
+    "bytes": 88073,
+    "sha256": "053080271145341ffb3e88fa08e371244952d856183f739f439d9ed144666bd6",
+    "git_blob": "6609af19d86b7f0f156f8671f0f656edf871cd68"
+  },
+  {
+    "lab": "cm_connected_lab",
+    "id": "CM-C07",
+    "bytes": 46887,
+    "sha256": "ec9c0cfc4640c67fc31095f44466aef0126db505fa85cbf13673edf30c23e4be",
+    "git_blob": "39c3b79f51645c5a1b19d986401ff52d434a3762"
+  },
+  {
+    "lab": "cm_continuous_boundary_lab",
+    "id": "CM-C08",
+    "bytes": 41928,
+    "sha256": "63075e345427364f6d21a5413a13d28faa6e664bcbec443e9d47d6de233884ba",
+    "git_blob": "11ce47bae18f731336df8999a28f2c066a51a83b"
+  },
+  {
+    "lab": "cm_surface3d_lab",
+    "id": "CM-C09",
+    "bytes": 51641,
+    "sha256": "f3d0b37c6d9ce8dfcfb1386aa1a60259fe3afd66fa92ae468a638997e5917aa9",
+    "git_blob": "dd94ad8f75d0fa719e2467b0094bae9958fa84d2"
+  },
+  {
+    "lab": "cm_rotated3d_lab",
+    "id": "CM-C10",
+    "bytes": 100668,
+    "sha256": "97a8500c6cde32bfd73bb22c4d6e3244eb2b21e078e5d72b8a43bd8629f38008",
+    "git_blob": "90f2d0f0a8f6ba59a4c4b708ba6afe315521dd5b"
+  }
+]
